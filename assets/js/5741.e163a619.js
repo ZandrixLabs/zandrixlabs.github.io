@@ -1,0 +1,1 @@
+(Array.isArray(globalThis.webpackChunkzandrix_doc)?globalThis.webpackChunkzandrix_doc:globalThis.webpackChunkzandrix_doc=[]).push([[5741],{5741(){}}]);

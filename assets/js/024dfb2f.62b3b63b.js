@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkzandrix_doc)?globalThis.webpackChunkzandrix_doc:globalThis.webpackChunkzandrix_doc=[]).push([[5357],{3681(a){a.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"zandp"}')}}]);
